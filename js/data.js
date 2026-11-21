@@ -1,6 +1,24 @@
 // Fonte da verdade dos projetos. Capas ilustrativas geradas para cada projeto.
 const PROJECTS = [
   {
+    "titulo": "Primeiro Passo Manaus",
+    "site": "Primeiro Passo Manaus",
+    "categoria": "Empregabilidade",
+    "subtitulo": "Busca de vagas de jovem aprendiz em Manaus",
+    "descricao": "Portal que reúne vagas de aprendizagem e primeiro emprego em Manaus. O catálogo consulta Gupy e Sine Manaus, oferece filtros por idade, tipo e fonte e leva ao anúncio original para candidatura.",
+    "tags": [
+      "JavaScript",
+      "Cloudflare Workers",
+      "GitHub Pages"
+    ],
+    "url": "https://ianakiles.github.io/primeiro-passo-manaus/",
+    "periodo": "nov. 2026",
+    "instituicao": "Projeto autoral",
+    "capa": "media/cases/primeiro-passo-manaus-cover.webp",
+    "aspecto": 1.333,
+    "manutencao": false
+  },
+  {
     "titulo": "Rede Neural Quântica",
     "site": "Quantico Alfa",
     "categoria": "Pesquisa",
