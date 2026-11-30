@@ -1,6 +1,25 @@
 // Fonte da verdade dos projetos. Capas ilustrativas geradas para cada projeto.
 const PROJECTS = [
   {
+    "titulo": "Central de Mensagens",
+    "site": "Central de Mensagens",
+    "categoria": "Automação",
+    "subtitulo": "Automação da comunicação escolar pelo WhatsApp",
+    "descricao": "Ferramenta web criada para reduzir a repetição no contato com alunos. Preenche mensagens de falta, reposição, cancelamento e outros avisos a partir do nome, código, telefone, horário de aula e módulo atual. Permite criar e editar modelos salvos no navegador e abrir a conversa no WhatsApp com o texto pronto, sem armazenar dados pessoais dos alunos no sistema.",
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "LocalStorage"
+    ],
+    "url": "https://ianakiles.github.io/central-de-mensagen/",
+    "periodo": "nov. 2026",
+    "instituicao": "Projeto autoral",
+    "capa": "media/cases/central-de-mensagens-cover.svg",
+    "aspecto": 1.6,
+    "manutencao": false
+  },
+  {
     "titulo": "Primeiro Passo Manaus",
     "site": "Primeiro Passo Manaus",
     "categoria": "Empregabilidade",

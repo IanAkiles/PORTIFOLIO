@@ -39,3 +39,7 @@ Link: burn/index.html
 Vida de uma Singularidade
 Site: Vida Singularidade
 Link: https://vidasingularidade.netlify.app/
+
+Central de Mensagens
+Site: Central de Mensagens
+Link: https://ianakiles.github.io/central-de-mensagen/
