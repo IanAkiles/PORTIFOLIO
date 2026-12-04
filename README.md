@@ -1,5 +1,7 @@
 # Portfólio de Ian Akiles
 
+[Ver o portfólio publicado](https://ianakiles.com.br/)
+
 Site estático com projetos, contato e experiências interativas. A página usa módulos JavaScript, então rode a prévia por HTTP.
 
 ```sh
