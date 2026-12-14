@@ -1,6 +1,20 @@
 // Fonte da verdade dos projetos. Capas ilustrativas geradas para cada projeto.
 const PROJECTS = [
   {
+    "titulo": "Tech Quiz ao Vivo",
+    "site": "Quiz multiplayer de tecnologia",
+    "categoria": "Edtech",
+    "subtitulo": "Um telão para a turma, um controle em cada celular",
+    "descricao": "Cada quadro da galeria 3D abre uma pergunta sobre tecnologia. Os participantes entram pelo QR Code ou PIN e têm 30 segundos para responder pelo celular. Ao fim de cada rodada, todos veem a resposta correta, a explicação e sua posição no placar. Para testar sozinho, abra o telão e adicione jogadores simulados.",
+    "tags": ["JavaScript", "Node.js", "WebSocket", "Three.js"],
+    "url": "https://tech-quiz-ianakiles.onrender.com/",
+    "periodo": "dez. 2026",
+    "instituicao": "Projeto autoral",
+    "capa": "media/cases/tech-quiz-cover.jpg",
+    "aspecto": 1.6,
+    "manutencao": false
+  },
+  {
     "titulo": "Central de Mensagens",
     "site": "Central de Mensagens",
     "categoria": "Automação",
