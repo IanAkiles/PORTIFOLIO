@@ -23,6 +23,20 @@
 .hero-btn { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 0 24px; font: 500 14px/1 var(--sans); text-decoration: none; border: 1px solid #435340; border-radius: 3px; }
 .hero-btn-primary { background: var(--hero-green); border-color: var(--hero-green); color: #080c09; }
 .hero-btn-mint { color: #eaf0e8; background: #080c09; }
+.hero-btn-game { gap: 10px; color: var(--hero-green); background: #102015; border-color: #638951; }
+.hero-btn-game svg { flex-shrink: 0; }
+.hero-btn-game:hover { border-color: var(--hero-green); background: #162e19; }
+@media (min-width: 821px) {
+  .hero-actions { max-width: calc(100% - 380px); flex-wrap: wrap; }
+}
+@media (max-width: 1100px) and (min-width: 821px) {
+  .hero-actions { max-width: calc(100% - 320px); }
+}
+@media (max-width: 640px) {
+  .hero .hero-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 370px; }
+  .hero-actions .hero-btn { padding: 0 6px; text-align: center; line-height: 1.25; }
+  .hero-btn-game { grid-column: 1 / -1; }
+}
 .hero-btn:hover, .hero-cta:hover { transform: translateY(-2px); }
 .hero-featured { border-top: 1px solid #2a352b; padding-top: 24px; }
 .featured-head { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
