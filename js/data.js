@@ -38,13 +38,13 @@ const PROJECTS = [
     "site": "Primeiro Passo Manaus",
     "categoria": "Empregabilidade",
     "subtitulo": "Busca de vagas de jovem aprendiz em Manaus",
-    "descricao": "Portal que reúne vagas de aprendizagem e primeiro emprego em Manaus. O catálogo consulta Gupy e Sine Manaus, oferece filtros por idade, tipo e fonte e leva ao anúncio original para candidatura.",
+    "descricao": "Portal que reúne vagas de aprendizagem e primeiro emprego em Manaus. O catálogo consulta Gupy e Amazon Jobs, oferece filtros por idade, tipo e fonte e leva ao anúncio original para candidatura.",
     "tags": [
       "JavaScript",
       "Cloudflare Workers",
       "GitHub Pages"
     ],
-    "url": "https://ianakiles.github.io/primeiro-passo-manaus/",
+    "url": "https://primeiro-passo-manaus.akilesian424.chatgpt.site/",
     "periodo": "nov. 2026",
     "instituicao": "Projeto autoral",
     "capa": "media/cases/primeiro-passo-manaus-cover.webp",
