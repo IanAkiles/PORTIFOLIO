@@ -34,6 +34,23 @@ const PROJECTS = [
     "manutencao": false
   },
   {
+    "titulo": "Laboratório de T.I. e Nivelamento",
+    "site": "Laboratório de T.I.",
+    "categoria": "Edtech",
+    "subtitulo": "Atividades práticas de informática em um só lugar",
+    "descricao": "Portal para alunos praticarem digitação, conceitos de informática e organização de arquivos. O laboratório reúne as atividades em uma interface direta para usar em sala de aula.",
+    "tags": [
+      "HTML5",
+      "CSS3"
+    ],
+    "url": "https://ianakiles.github.io/LABORATORIOT.I/",
+    "periodo": "dez. 2026",
+    "instituicao": "Projeto autoral",
+    "capa": "media/cases/laboratorio-ti-cover.svg",
+    "aspecto": 1.6,
+    "manutencao": false
+  },
+  {
     "titulo": "Primeiro Passo Manaus",
     "site": "Primeiro Passo Manaus",
     "categoria": "Empregabilidade",
