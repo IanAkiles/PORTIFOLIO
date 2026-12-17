@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+  <title>Orla 86: uma avenida à beira-mar</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1a1638"/><stop offset="1" stop-color="#c9626e"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#286274"/><stop offset="1" stop-color="#111e39"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h960v600H0z"/>
+  <circle cx="746" cy="192" r="90" fill="#ffd497"/>
+  <path fill="url(#sea)" d="M0 300h960v300H0z"/>
+  <path d="M470 321h427m-272 27h306m-211 27h240" stroke="#faaf96" opacity=".6" stroke-width="3"/>
+  <path fill="#e7a977" d="M0 343l466-43 494 206v94H0z"/>
+  <path fill="#262539" d="M0 373l456-73L780 600H0z"/>
+  <path d="M73 600l373-288m38 36 31 27m28 25 46 43m36 32 63 58m36 35 35 32" fill="none" stroke="#ffdc9a" stroke-width="4"/>
+  <path fill="#32223f" d="M0 265l124-26 65 42v91L0 399z"/><path fill="#643a55" d="M0 280l124-26v112L0 393z"/>
+  <path fill="#42334d" d="M127 292l119-19 38 34v37l-157 24z"/><path fill="#87516b" d="M132 299l106-17v63l-106 16z"/>
+  <path d="M16 309l84-16m-84 36 84-16m50 1 67-11m-67 26 67-11" stroke="#ffb76f" stroke-width="4"/>
+  <text x="54" y="99" fill="#ffc48c" font-family="monospace" font-size="19" letter-spacing="5">AVENIDA ATLÂNTICA</text>
+  <text x="49" y="192" fill="#fff4d9" font-family="system-ui,sans-serif" font-size="92" font-weight="850" letter-spacing="-4">ORLA 86</text>
+</svg>
